@@ -6,7 +6,7 @@ Interactive 3D Solar System built with **Three.js** and **Vite**, featuring real
 
 ## 🚀 Live Demo
 
-👉 https://atta3554.github.io/solar-system/
+👉 https://elmira-ashrafi.github.io/solar-system/
 
 ---
 
